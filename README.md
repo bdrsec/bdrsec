@@ -1,5 +1,18 @@
 ## Hi there 👋
 
+I'm Baudouin, a cybersecurity and ethical hacking bachelor's student.
+
+* 🛡️ Incident response & secure administration
+* 😈 Ethical hacking in virtualized environments
+* 🔍 OSINT
+
+😁 I like analyzing how systems work (and how they break) to better protect them, and automating everything that can be automated (Python, PowerShell, Bash).
+
+🌱 Currently: preparing for the CCNA, penetration testing labs, automation scripts.
+
+🤝 Looking for a cybersecurity internship (April – August 2027).
+
+💬 Find me on [LinkedIn](https://linkedin.com/in/baudouin-de-ruffray)
 <!--
 **bdrsec/bdrsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
