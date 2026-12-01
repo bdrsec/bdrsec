@@ -3,6 +3,9 @@
 I'm Baudouin, a cybersecurity and ethical hacking bachelor's student.
 
 * 🛡️ Incident response & secure administration
+* 🚨 SOC & log analysis
+* 🌐 Network security
+* 📋 GRC: GDPR & ISO 27001 (introduction)
 * 😈 Ethical hacking in virtualized environments
 * 🔍 OSINT
 
