@@ -6,10 +6,10 @@ I'm Baudouin, a cybersecurity and ethical hacking bachelor's student.
 * 🚨 SOC & log analysis
 * 🌐 Network security
 * 📋 GRC: RGPD & ISO 27001 (introduction)
-* 😈 Ethical hacking in virtualized environments
+* 💻 Ethical hacking in virtualized environments
 * 🔍 OSINT
 
-😁 I like analyzing how systems work (and how they break) to better protect them, and automating everything that can be automated (Python, PowerShell, Bash).
+😁 I like analyzing how systems work to better protect them, and automating everything that can be automated (Python, PowerShell, Bash).
 
 🌱 Currently: preparing for the CCNA, penetration testing labs, automation scripts.
 
