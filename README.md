@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Baudouin, a cybersecurity and ethical hacking bachelor's student.
+I'm Bdr, a cybersecurity and ethical hacking bachelor's student.
 
 * 🛡️ Incident response & secure administration
 * 🚨 SOC & log analysis
